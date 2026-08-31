@@ -1,0 +1,32 @@
+[project]
+name = "zotero-notebooklm-sync"
+version = "0.1.0"
+description = "Incrementally synchronize Zotero PDF attachments to a NotebookLM notebook"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Yulong Ge" }]
+keywords = ["zotero", "notebooklm", "sync"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+urls.Homepage = "https://github.com/yulong-ge/zotero-notebooklm-sync"
+urls.Repository = "https://github.com/yulong-ge/zotero-notebooklm-sync"
+
+[project.scripts]
+zotero-notebooklm-sync = "zotero_notebooklm_sync.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

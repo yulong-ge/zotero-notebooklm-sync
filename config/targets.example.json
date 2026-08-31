@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "zotero": {
+    "api_base": "http://127.0.0.1:23119/api/users/0"
+  },
+  "defaults": {
+    "source_limit_hint": 300,
+    "source_wait_timeout_seconds": 600
+  },
+  "targets": [
+    {
+      "name": "example-collection",
+      "collection_key": "ABCD1234",
+      "collection_path": "Research/Example Collection",
+      "notebook_id": "00000000-0000-0000-0000-000000000000",
+      "notebook_title": "Example Notebook"
+    }
+  ]
+}
