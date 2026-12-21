@@ -1,5 +1,7 @@
 # Zotero → NotebookLM PDF sync
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Incrementally mirror PDF attachments from one or more Zotero collections into
 NotebookLM notebooks. Managed sources are titled with a marker such as
 `[Zotero:COLLECTIONKEY:ATTACHMENTKEY]`. The tool adds new PDFs, skips
@@ -70,3 +72,7 @@ uv sync
 uv run pytest
 make install-local
 ```
+
+## License
+
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License.
